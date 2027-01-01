@@ -84,6 +84,10 @@ Five lines there are load-bearing and easy to break:
 
 **Medium verbosity.** Comment where something is non-obvious or where an explicit decision was made — a constraint that looks removable but isn't, an ordering that matters, a shape chosen over the more natural one. No inline essays.
 
+## Pull requests
+
+In the PR description, start with a link to the branch's Vercel preview deployment: `[Preview](https://<branch-url>)`. Use the branch URL, which always serves the latest push, not a single deployment's URL. Copy it from Vercel (its comment on the PR, or the deployment's domains) instead of guessing it, because Vercel shortens long names. If the link isn't available until the PR is open, add it right after.
+
 ## Gotchas
 
 - **The proxy validates the session; it does not check the cookie exists.** The purge deletes idle users while their cookies stay valid, so a returning visitor arrives with a well-formed cookie for a deleted user. A presence check passes it, sign-in is skipped, and with no sign-in UI that browser is permanently dead.
